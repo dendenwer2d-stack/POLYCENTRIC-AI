@@ -1,0 +1,23 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Temporary archives and build output
+*.zip
+*.7z
+*.tar
+*.tar.gz
+/build/
+/dist/
+
+# Python cache (if future tooling is added)
+__pycache__/
+*.py[cod]
